@@ -35,7 +35,7 @@ AIエージェントに導入を依頼できる、技術スタックに依存し
 | [AGENTS.md](AGENTS.md)            | このリポジトリを編集するエージェント向けの入口と、規約への参照                       |
 | [.gitattributes](.gitattributes)  | Gitでのテキスト・改行の取り扱いを指定する                                            |
 | [.gitignore](.gitignore)          | Pythonキャッシュなど、履歴へ含めない一時ファイルを指定する。旧版から保持している設定 |
-| [templates/](templates/README.md) | 導入先へ配置する協働規約・Git規約・エージェント指示・2種類のREADME原稿               |
+| [templates/](templates/README.md) | 導入先へ配置する協働規約・Git規約・エージェント指示・2種類のREADME原稿・生成手順書   |
 
 ## README管理の対象外
 
@@ -79,3 +79,4 @@ AIエージェントに導入を依頼できる、技術スタックに依存し
 | 2026-12-16 | INSTALL.md、README.md、templates/                        | 会話と人が読む文書の説明ルールを追加し、初回導入の案内から不要な準備の列挙を削除した                                                                                                               |
 | 2026-12-16 | README.md、templates/                                    | 追跡しない生成物の再現性と、入力・手順・環境の管理および再生成検証を規約化した                                                                                                                     |
 | 2026-12-16 | README.md、templates/                                    | 外部ソースなどを含む依存の解決から生成・検証までを手順書で再実行できる規約へ修正した                                                                                                               |
+| 2026-12-16 | INSTALL.md、README.md、templates/                        | 生成手順書のテンプレートと、生成対象ごとに適合させる導入手順を追加した                                                                                                                             |

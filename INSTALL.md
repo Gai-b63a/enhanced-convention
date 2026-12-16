@@ -16,13 +16,14 @@ AIエージェントに、このリポジトリを参照できる状態で「Enh
 
 ### 2. 配置用ファイルを適合させる
 
-| 原稿                                                 | 標準配置先                            | 適合する内容                                       |
-| ---------------------------------------------------- | ------------------------------------- | -------------------------------------------------- |
-| [AGENT_CONVENTION.md](templates/AGENT_CONVENTION.md) | `/AGENT_CONVENTION.md`                | 作業権限と文書管理。既存の決定との整合性           |
-| [CONTRIBUTING.md](templates/CONTRIBUTING.md)         | `/CONTRIBUTING.md`                    | Git方針、プロジェクト設定、検証方法                |
-| [AGENTS.md](templates/AGENTS.md)                     | `/AGENTS.md`                          | 規約への参照と既存のプロジェクト固有指示           |
-| [README.project.md](templates/README.project.md)     | `/README.md`                          | プロジェクトの目的・利用方法・構成・開発入口       |
-| [README.directory.md](templates/README.directory.md) | 各管理対象ディレクトリの `/README.md` | そのディレクトリの責務・各ファイルの用途・変更履歴 |
+| 原稿                                                 | 標準配置先                                             | 適合する内容                                       |
+| ---------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------- |
+| [AGENT_CONVENTION.md](templates/AGENT_CONVENTION.md) | `/AGENT_CONVENTION.md`                                 | 作業権限と文書管理。既存の決定との整合性           |
+| [GENERATION.md](templates/GENERATION.md)             | 生成対象ごとの手順書（例: /docs/generation/対象名.md） | 外部依存、生成操作、検証条件と記録                 |
+| [CONTRIBUTING.md](templates/CONTRIBUTING.md)         | `/CONTRIBUTING.md`                                     | Git方針、プロジェクト設定、検証方法                |
+| [AGENTS.md](templates/AGENTS.md)                     | `/AGENTS.md`                                           | 規約への参照と既存のプロジェクト固有指示           |
+| [README.project.md](templates/README.project.md)     | `/README.md`                                           | プロジェクトの目的・利用方法・構成・開発入口       |
+| [README.directory.md](templates/README.directory.md) | 各管理対象ディレクトリの `/README.md`                  | そのディレクトリの責務・各ファイルの用途・変更履歴 |
 
 表の `/` は導入先リポジトリのルートを表し、OSのルートではない。ディレクトリ版はそれぞれの対象ディレクトリ内へ置く。`templates/README.md` は原稿群の説明なので、導入先へコピーしない。
 
@@ -30,6 +31,7 @@ AIエージェントに、このリポジトリを参照できる状態で「Enh
 - 同名ファイルや既存の正本があれば、原稿で上書きせず内容を照合して統合する。既存の判断や注意事項を保ち、規則の重複管理を避ける。標準と異なる配置でもよいが、正本と相対リンクを明確にする。
 - ルートにはプロジェクト版READMEを使い、管理対象の他の全ディレクトリにはディレクトリ版READMEを適合させる。実物からファイルの目的・用途を確認し、除外したディレクトリのパスと理由をルートREADMEへ記録する。
 - 既存のエージェント指示へ規約の参照を追加する。入口がなければAGENTS.mdを作る。新たにdocsなどのディレクトリを作った場合も、そのREADMEを用意する。
+- 再生成が必要な生成物がある場合はGENERATION.mdを対象ごとに適合させる。既存の手順書があれば統合し、所属ディレクトリのREADMEから参照する。生成対象がなければ配置は対象外とする。手順書の整備と再生成の実行結果を区別し、未実施の検証は明記する。
 - 再導入では差分だけを適用し、同じ規則・参照・履歴を重複追加しない。固有設定を原稿の初期値へ戻さない。元のEnhanced Conventionのローカル絶対パスに依存させない。
 
 ### 3. 確認して完了する

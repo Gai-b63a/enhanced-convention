@@ -13,7 +13,10 @@
 | [README.directory.md](README.directory.md) | ディレクトリの責務・直下のファイル用途・変更履歴を説明する原稿                   | 管理対象の各ディレクトリの `README.md`。ルートにはproject版を使う        |
 | [AGENTS.md](AGENTS.md)                     | エージェントが最初に読む規約への参照とプロジェクト固有指示                       | リポジトリ直下の `AGENTS.md`、または既存のエージェント指示ファイルへ統合 |
 | [AGENT_CONVENTION.md](AGENT_CONVENTION.md) | 作業権限、会話と文書の説明、呼称の定義、指摘からのルール見直し、README管理の規約 | リポジトリ直下の `AGENT_CONVENTION.md`                                   |
+| [GENERATION.md](GENERATION.md)             | 外部依存の解決、生成操作、検証と記録の手順書原稿                                 | 生成対象ごとの手順書                                                     |
 | [CONTRIBUTING.md](CONTRIBUTING.md)         | ブランチ、コミット、生成物の再現性、検証、レビュー、統合、履歴保護の規約         | リポジトリ直下の `CONTRIBUTING.md`                                       |
+
+GENERATION.mdは生成対象ごとに適合させる。配置例は docs/generation/対象名.md。
 
 ## 利用・変更時の注意
 
@@ -43,3 +46,4 @@
 | 2026-12-16 | AGENT_CONVENTION.md、README.md                                                                     | 読み手に必要な情報を優先する説明ルールと、補足・否定が必要な条件を追加した                           |
 | 2026-12-16 | CONTRIBUTING.md、README.md                                                                         | Gitで追跡しない生成物を追跡済みソースから再現するルールと検証方法を追加した                          |
 | 2026-12-16 | CONTRIBUTING.md、README.md                                                                         | 外部依存と操作手順を含めてAIエージェントが再生成する条件、検証、再現性が失われた場合の対応を明記した |
+| 2026-12-16 | GENERATION.md、README.md                                                                           | 外部依存を含む再生成の手順書テンプレートを追加した                                                   |
