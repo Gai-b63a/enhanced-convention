@@ -1,4 +1,0 @@
-interface:
-  display_name: "Enhanced Convention"
-  short_description: "技術スタックを問わず、目的が明確で短命なブランチと検証可能なGit運用を導入する"
-  default_prompt: "$enhanced-convention を使って、このプロジェクトの既存方針に合わせてGit開発慣習を導入してください。"
