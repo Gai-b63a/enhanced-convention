@@ -13,7 +13,7 @@
 | [README.directory.md](README.directory.md) | ディレクトリの責務・直下のファイル用途・変更履歴を説明する原稿                   | 管理対象の各ディレクトリの `README.md`。ルートにはproject版を使う        |
 | [AGENTS.md](AGENTS.md)                     | エージェントが最初に読む規約への参照とプロジェクト固有指示                       | リポジトリ直下の `AGENTS.md`、または既存のエージェント指示ファイルへ統合 |
 | [AGENT_CONVENTION.md](AGENT_CONVENTION.md) | 作業権限、会話と文書の説明、呼称の定義、指摘からのルール見直し、README管理の規約 | リポジトリ直下の `AGENT_CONVENTION.md`                                   |
-| [CONTRIBUTING.md](CONTRIBUTING.md)         | ブランチ、コミット、検証、レビュー、統合、履歴保護の規約                         | リポジトリ直下の `CONTRIBUTING.md`                                       |
+| [CONTRIBUTING.md](CONTRIBUTING.md)         | ブランチ、コミット、生成物の再現性、検証、レビュー、統合、履歴保護の規約         | リポジトリ直下の `CONTRIBUTING.md`                                       |
 
 ## 利用・変更時の注意
 
@@ -41,3 +41,4 @@
 | 2026-12-16 | AGENT_CONVENTION.md、AGENTS.md、README.md                                                          | ユーザーの指摘を継続的なルール変更として検討し、導入先の正本文書へ反映する判断基準と手順を追加した |
 | 2026-12-16 | README.md                                                                                          | 導入ガイドへの参照をINSTALL.mdへ更新した                                                           |
 | 2026-12-16 | AGENT_CONVENTION.md、README.md                                                                     | 読み手に必要な情報を優先する説明ルールと、補足・否定が必要な条件を追加した                         |
+| 2026-12-16 | CONTRIBUTING.md、README.md                                                                         | Gitで追跡しない生成物を追跡済みソースから再現するルールと検証方法を追加した                        |
