@@ -4,11 +4,11 @@ AIエージェントに導入を依頼できる、技術スタックに依存し
 
 ## 使い方
 
-このリポジトリをAIエージェントが参照できる状態で、[導入ガイド](ENHANCED_CONVENTION.md)を指定し、次のように依頼してください。
+このリポジトリをAIエージェントが参照できる状態で、[導入ガイド](INSTALL.md)を指定し、次のように依頼してください。
 
 > この文書のEnhanced Conventionを、現在のプロジェクトに導入してください。
 
-配置用の原稿は [templates/](templates/README.md) に、導入手順はENHANCED_CONVENTION.mdに分けています。ローカルのリポジトリ、参照可能なリポジトリURL、またはガイドとtemplates一式を渡してください。Pythonや専用ツール、Skillのインストールは不要です。
+配置用の原稿は [templates/](templates/README.md) に、導入手順はINSTALL.mdに分けています。ローカルのリポジトリ、参照可能なリポジトリURL、またはガイドとtemplates一式を渡してください。Pythonや専用ツール、Skillのインストールは不要です。
 
 エージェントが既存の規約と設定を確認し、プロジェクトに合う形で規約を統合し、AGENTS.mdなどの入口から参照できるようにします。ルートREADMEと管理対象ディレクトリのREADMEも、templates内の個別ファイルから整備します。
 
@@ -26,14 +26,14 @@ AIエージェントに導入を依頼できる、技術スタックに依存し
 
 ## 直下のファイルとディレクトリ
 
-| パス                                             | 目的・用途                                                                           |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| [README.md](README.md)                           | プロジェクトの概要、導入方法、構成、検証、変更履歴を説明する                         |
-| [ENHANCED_CONVENTION.md](ENHANCED_CONVENTION.md) | templates内の原稿を選び、適合・配置するための導入ガイド                              |
-| [AGENTS.md](AGENTS.md)                           | このリポジトリを編集するエージェント向けの入口と、規約への参照                       |
-| [.gitattributes](.gitattributes)                 | Gitでのテキスト・改行の取り扱いを指定する                                            |
-| [.gitignore](.gitignore)                         | Pythonキャッシュなど、履歴へ含めない一時ファイルを指定する。旧版から保持している設定 |
-| [templates/](templates/README.md)                | 導入先へ配置する協働規約・Git規約・エージェント指示・2種類のREADME原稿               |
+| パス                              | 目的・用途                                                                           |
+| --------------------------------- | ------------------------------------------------------------------------------------ |
+| [README.md](README.md)            | プロジェクトの概要、導入方法、構成、検証、変更履歴を説明する                         |
+| [INSTALL.md](INSTALL.md)          | templates内の原稿を選び、適合・配置するための導入ガイド                              |
+| [AGENTS.md](AGENTS.md)            | このリポジトリを編集するエージェント向けの入口と、規約への参照                       |
+| [.gitattributes](.gitattributes)  | Gitでのテキスト・改行の取り扱いを指定する                                            |
+| [.gitignore](.gitignore)          | Pythonキャッシュなど、履歴へ含めない一時ファイルを指定する。旧版から保持している設定 |
+| [templates/](templates/README.md) | 導入先へ配置する協働規約・Git規約・エージェント指示・2種類のREADME原稿               |
 
 ## README管理の対象外
 
@@ -73,3 +73,4 @@ AIエージェントに導入を依頼できる、技術スタックに依存し
 | 2026-12-16 | ENHANCED_CONVENTION.md、AGENTS.md、README.md、templates/ | 配置用ファイルをtemplatesへ分離し、導入ガイドと原稿を役割ごとに整理した。テンプレートの配置対応と専用READMEを追加した                                                                              |
 | 2026-12-16 | README.md、templates/                                    | 協働規約へユーザーへの呼称の定義を追加し、提供する慣習の説明を更新した                                                                                                                             |
 | 2026-12-16 | README.md、templates/                                    | 導入後のフィードバックから協働規約や仕様を見直す運用を追加した                                                                                                                                     |
+| 2026-12-16 | INSTALL.md、README.md                                    | 導入ガイドをENHANCED_CONVENTION.mdからINSTALL.mdへ改名し、現行の参照を更新した                                                                                                                     |

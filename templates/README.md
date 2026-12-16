@@ -30,7 +30,7 @@
 ## 関連資料
 
 - [プロジェクトの説明](../README.md)
-- [導入ガイド](../ENHANCED_CONVENTION.md)
+- [導入ガイド](../INSTALL.md)
 
 ## 変更履歴
 
@@ -39,3 +39,4 @@
 | 2026-12-16 | README.md、README.project.md、README.directory.md、AGENTS.md、AGENT_CONVENTION.md、CONTRIBUTING.md | 単一導入文書から規約とREADME原稿を分離し、導入先へ配置できる個別テンプレートとして定義した         |
 | 2026-12-16 | AGENT_CONVENTION.md、README.md                                                                     | 冗長な説明を短くする呼称の利用を認め、ユーザーへの初出時に対象と意味を定義する規則を追加した       |
 | 2026-12-16 | AGENT_CONVENTION.md、AGENTS.md、README.md                                                          | ユーザーの指摘を継続的なルール変更として検討し、導入先の正本文書へ反映する判断基準と手順を追加した |
+| 2026-12-16 | README.md                                                                                          | 導入ガイドへの参照をINSTALL.mdへ更新した                                                           |
