@@ -1,6 +1,6 @@
 # Enhanced Conventionの導入ガイド
 
-AIエージェントに、このリポジトリを参照できる状態で「Enhanced Conventionをこのプロジェクトに導入して」と依頼してください。配置する文書の原稿は [templates/](templates/README.md) にあります。Python、Node.js、専用インストーラー、Skillのインストールは不要です。
+AIエージェントに、このリポジトリを参照できる状態で「Enhanced Conventionをこのプロジェクトに導入して」と依頼してください。配置する文書の原稿は [templates/](templates/README.md) にあります。
 
 このガイドだけではテンプレート本文を含みません。ローカルのリポジトリ、参照可能なリポジトリURL、またはガイドとtemplates一式を渡してください。
 
