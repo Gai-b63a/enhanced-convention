@@ -1,0 +1,4 @@
+interface:
+  display_name: "ゲーム素材の探索"
+  short_description: "複数の配布元を調べ、ゲームの画風や用途と利用条件に合う素材を探す"
+  default_prompt: "$search-assets で、このゲームの条件に合う素材を配布元ごとに探して比較してください。"
