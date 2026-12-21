@@ -1,0 +1,4 @@
+interface:
+  display_name: "多方向からの造形"
+  short_description: "多方向の原画や回転動画を使い、Blenderで形を合わせる"
+  default_prompt: "$model-from-image で多方向の原画を作り、人物をBlenderで再現し、原画と比較してください。"

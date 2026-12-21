@@ -15,6 +15,7 @@
 | [AGENT_CONVENTION.md](AGENT_CONVENTION.md) | 作業権限、会話と文書の説明、呼称の定義、指摘からのルール見直し、README管理の規約 | リポジトリ直下の `AGENT_CONVENTION.md`                                   |
 | [GENERATION.md](GENERATION.md)             | 外部依存の解決、生成操作、検証と記録の手順書原稿                                 | 生成対象ごとの手順書                                                     |
 | [CONTRIBUTING.md](CONTRIBUTING.md)         | ブランチ、コミット、生成物の再現性、検証、レビュー、統合、履歴保護の規約         | リポジトリ直下の `CONTRIBUTING.md`                                       |
+| [skills/](skills/README.md) | 個別に選べるスキルの原稿と配置表 | 選択したものだけを `.agents/skills/` に配置 |
 
 GENERATION.mdは生成対象ごとに適合させる。配置例は docs/generation/対象名.md。
 
@@ -39,6 +40,7 @@ GENERATION.mdは生成対象ごとに適合させる。配置例は docs/generat
 
 | 日付       | 対象                                                                                               | 変更内容・理由                                                                                       |
 | ---------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| 2026-12-21 | README.md、skills/ | 素材探索と画像からの造形の原稿を追加 |
 | 2026-12-16 | README.md、README.project.md、README.directory.md、AGENTS.md、AGENT_CONVENTION.md、CONTRIBUTING.md | 単一導入文書から規約とREADME原稿を分離し、導入先へ配置できる個別テンプレートとして定義した           |
 | 2026-12-16 | AGENT_CONVENTION.md、README.md                                                                     | 冗長な説明を短くする呼称の利用を認め、ユーザーへの初出時に対象と意味を定義する規則を追加した         |
 | 2026-12-16 | AGENT_CONVENTION.md、AGENTS.md、README.md                                                          | ユーザーの指摘を継続的なルール変更として検討し、導入先の正本文書へ反映する判断基準と手順を追加した   |
